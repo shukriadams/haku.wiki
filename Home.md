@@ -1,1 +1,1 @@
-Welcome to the haku wiki!
+Welcome to the haku [test](another-page)! 
